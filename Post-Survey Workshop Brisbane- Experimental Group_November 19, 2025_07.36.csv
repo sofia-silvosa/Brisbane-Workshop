@@ -1,0 +1,132 @@
+StartDate,EndDate,Status,IPAddress,Progress,Duration (in seconds),Finished,RecordedDate,ResponseId,RecipientLastName,RecipientFirstName,RecipientEmail,ExternalReference,LocationLatitude,LocationLongitude,DistributionChannel,UserLanguage,Confirm_Data,Post_Nickname,Mom_FirstName,Dad_FirstName,Post_QT_Year_1,Post_QT_Year_2,Post_QT_Year_3,Post_QT_Year_4,Post_QT_Year_5,Post_Year_Estimate,Post_Year_Confidence,Post_QT_Money_1,Post_QT_Money_2,Post_QT_Money_3,Post_QT_Money_4,Post_QT_Money_5,Pre_Money_Estimate,Pre_Money_Confidence,I_1,I_2,attention_check,O_1,O_2
+Start Date,End Date,Response Type,IP Address,Progress,Duration (in seconds),Finished,Recorded Date,Response ID,Recipient Last Name,Recipient First Name,Recipient Email,External Data Reference,Location Latitude,Location Longitude,Distribution Channel,User Language,Do you consent to allow us to use your survey responses for research purposes?,List out the nickname you chose for yourself for the purposes of this workshop.,What is your mother's first name?,What is your father's first name?,"By when do you think Australia will be able to become a net-zero economy? This could range from any year as early as 2040 or after 2070.
+
+
+
+But before you provide that estimate, please write down the thoughts that go through your mind as you estimate the year by which Australia will become a net-zero economy, thoughts that relate to the time it takes to achieve net-zero.
+
+
+
+Please try to come up with at least 3 thoughts. - Thought 1","By when do you think Australia will be able to become a net-zero economy? This could range from any year as early as 2040 or after 2070.
+
+
+
+But before you provide that estimate, please write down the thoughts that go through your mind as you estimate the year by which Australia will become a net-zero economy, thoughts that relate to the time it takes to achieve net-zero.
+
+
+
+Please try to come up with at least 3 thoughts. - Thought 2","By when do you think Australia will be able to become a net-zero economy? This could range from any year as early as 2040 or after 2070.
+
+
+
+But before you provide that estimate, please write down the thoughts that go through your mind as you estimate the year by which Australia will become a net-zero economy, thoughts that relate to the time it takes to achieve net-zero.
+
+
+
+Please try to come up with at least 3 thoughts. - Thought 3","By when do you think Australia will be able to become a net-zero economy? This could range from any year as early as 2040 or after 2070.
+
+
+
+But before you provide that estimate, please write down the thoughts that go through your mind as you estimate the year by which Australia will become a net-zero economy, thoughts that relate to the time it takes to achieve net-zero.
+
+
+
+Please try to come up with at least 3 thoughts. - Thought 4","By when do you think Australia will be able to become a net-zero economy? This could range from any year as early as 2040 or after 2070.
+
+
+
+But before you provide that estimate, please write down the thoughts that go through your mind as you estimate the year by which Australia will become a net-zero economy, thoughts that relate to the time it takes to achieve net-zero.
+
+
+
+Please try to come up with at least 3 thoughts. - Thought 5","Now, please provide your estimate by when you think Australia will become a net-zero economy.",How confident are you about the estimate you just gave?,"What total capital investment is needed for a clean energy supply and industrial decarbonization infrastructure, for Australia to become a net-zero economy? This could be anything from less than a $1 trillion to more than $3 trillion AUD.
+
+
+
+But before you provide that estimate, please write down the thoughts that go through your mind as you estimate the capital investment in clean energy supply and industrial decarbonization structure infrastructure needed for Australia to become a net-zero economy, thoughts that relate to the total capital needed to achieve net-zero. 
+
+
+
+Please try to come up with at least 3 thoughts. - Thought 1","What total capital investment is needed for a clean energy supply and industrial decarbonization infrastructure, for Australia to become a net-zero economy? This could be anything from less than a $1 trillion to more than $3 trillion AUD.
+
+
+
+But before you provide that estimate, please write down the thoughts that go through your mind as you estimate the capital investment in clean energy supply and industrial decarbonization structure infrastructure needed for Australia to become a net-zero economy, thoughts that relate to the total capital needed to achieve net-zero. 
+
+
+
+Please try to come up with at least 3 thoughts. - Thought 2","What total capital investment is needed for a clean energy supply and industrial decarbonization infrastructure, for Australia to become a net-zero economy? This could be anything from less than a $1 trillion to more than $3 trillion AUD.
+
+
+
+But before you provide that estimate, please write down the thoughts that go through your mind as you estimate the capital investment in clean energy supply and industrial decarbonization structure infrastructure needed for Australia to become a net-zero economy, thoughts that relate to the total capital needed to achieve net-zero. 
+
+
+
+Please try to come up with at least 3 thoughts. - Thought 3","What total capital investment is needed for a clean energy supply and industrial decarbonization infrastructure, for Australia to become a net-zero economy? This could be anything from less than a $1 trillion to more than $3 trillion AUD.
+
+
+
+But before you provide that estimate, please write down the thoughts that go through your mind as you estimate the capital investment in clean energy supply and industrial decarbonization structure infrastructure needed for Australia to become a net-zero economy, thoughts that relate to the total capital needed to achieve net-zero. 
+
+
+
+Please try to come up with at least 3 thoughts. - Thought 4","What total capital investment is needed for a clean energy supply and industrial decarbonization infrastructure, for Australia to become a net-zero economy? This could be anything from less than a $1 trillion to more than $3 trillion AUD.
+
+
+
+But before you provide that estimate, please write down the thoughts that go through your mind as you estimate the capital investment in clean energy supply and industrial decarbonization structure infrastructure needed for Australia to become a net-zero economy, thoughts that relate to the total capital needed to achieve net-zero. 
+
+
+
+Please try to come up with at least 3 thoughts. - Thought 5","Now, please provide your estimate for what total capital investment in clean energy supply and industrial decarbonization infrastructure is needed for Australia to become a net-zero economy.",How confident are you about the estimate you just gave?,"How much do you agree or disagree with the following statements related to your previous net-zero estimation?   
+
+
+
+Please read each statement carefully. - Every project is different; thus, comparing a given project to other projects is unnecessary.","How much do you agree or disagree with the following statements related to your previous net-zero estimation?   
+
+
+
+Please read each statement carefully. - If at all, it’s better to draw takeaways from successful projects than from failed ones.","How much do you agree or disagree with the following statements related to your previous net-zero estimation?   
+
+
+
+Please read each statement carefully. - If you are paying attention to this, please select ""Disagree"" for this item.","How much do you agree or disagree with the following statements related to your previous net-zero estimation?   
+
+
+
+Please read each statement carefully. - It helps to compare this project with similar past cases to make more reliable time and cost estimates.","How much do you agree or disagree with the following statements related to your previous net-zero estimation?   
+
+
+
+Please read each statement carefully. - It is important to base project forecasts on prior experiences with similar projects, independent of their success or failure."
+"{""ImportId"":""startDate"",""timeZone"":""America/Denver""}","{""ImportId"":""endDate"",""timeZone"":""America/Denver""}","{""ImportId"":""status""}","{""ImportId"":""ipAddress""}","{""ImportId"":""progress""}","{""ImportId"":""duration""}","{""ImportId"":""finished""}","{""ImportId"":""recordedDate"",""timeZone"":""America/Denver""}","{""ImportId"":""_recordId""}","{""ImportId"":""recipientLastName""}","{""ImportId"":""recipientFirstName""}","{""ImportId"":""recipientEmail""}","{""ImportId"":""externalDataReference""}","{""ImportId"":""locationLatitude""}","{""ImportId"":""locationLongitude""}","{""ImportId"":""distributionChannel""}","{""ImportId"":""userLanguage""}","{""ImportId"":""QID9""}","{""ImportId"":""QID2_TEXT""}","{""ImportId"":""QID10_TEXT""}","{""ImportId"":""QID11_TEXT""}","{""ImportId"":""QID3_1""}","{""ImportId"":""QID3_2""}","{""ImportId"":""QID3_3""}","{""ImportId"":""QID3_4""}","{""ImportId"":""QID3_5""}","{""ImportId"":""QID4""}","{""ImportId"":""QID5""}","{""ImportId"":""QID6_1""}","{""ImportId"":""QID6_2""}","{""ImportId"":""QID6_3""}","{""ImportId"":""QID6_4""}","{""ImportId"":""QID6_5""}","{""ImportId"":""QID7""}","{""ImportId"":""QID8""}","{""ImportId"":""QID15_2""}","{""ImportId"":""QID15_3""}","{""ImportId"":""QID15_6""}","{""ImportId"":""QID15_7""}","{""ImportId"":""QID15_9""}"
+2025-11-04 23:34:52,2025-11-04 23:41:55,0,*******,100,422,1,2025-11-04 23:41:55,R_41pU3lzQ799BHPt,*******,*******,*******,*******,*******,*******,qr,EN,1,Jez,Alison,Colin,"Renewables  are not yet a reliable continuous /reliable power source ","Misinformation surrounding fossil fuels, and mot enough of a narrative as a transitional energy","Relative opaqueness around our current energy mix and its carbon intensity eg the role coal plays over gas ",,,5,2,,,,,,,,3,3,2,5,6
+2025-11-04 23:34:24,2025-11-04 23:46:56,0,*******,100,751,1,2025-11-04 23:46:56,R_94LUVoeCesc5m7u,*******,*******,*******,*******,*******,*******,qr,EN,1,Joe P,Maria,Peter,2060,2070,2055,,,3,4,,,,,,,,2,2,2,6,6
+2025-11-04 23:34:44,2025-11-04 23:56:13,0,*******,100,1289,1,2025-11-04 23:56:14,R_4CywCZ8un8hhuEm,*******,*******,*******,*******,*******,*******,qr,EN,1,Em,Ordanka,Blagoa,,,,,,,,Govt policy,Social trends,"Innovation ",,,3,1,1,1,2,7,7
+2025-11-05 00:08:27,2025-11-05 00:08:37,0,*******,100,10,1,2025-11-05 00:08:38,R_4q9snrebZEsNsh8,*******,*******,*******,*******,*******,*******,qr,EN,2,,,,,,,,,,,,,,,,,,,,,,
+2025-11-05 00:07:04,2025-11-05 00:08:56,0,*******,100,112,1,2025-11-05 00:08:57,R_415LMu72V1Yy1Ca,*******,*******,*******,*******,*******,*******,qr,EN,1,Wantok,Lynne,Barry,,,,,,,,Government policy,Coordination internationally,Qualified workforce,Technology,,3,1,3,4,2,2,3
+2025-11-05 00:07:07,2025-11-05 00:09:24,0,*******,100,136,1,2025-11-05 00:09:24,R_42iprwqsaxtRrpg,*******,*******,*******,*******,*******,*******,qr,EN,1,AdamC,Anne,Bruce,,,,,,,,Scale of the problem,Technology development required,"Impact of Global politics ",,,5,5,2,1,2,6,6
+2025-11-05 00:07:13,2025-11-05 00:09:38,0,*******,100,144,1,2025-11-05 00:09:38,R_4tnLIePU3bG0iKB,*******,*******,*******,*******,*******,*******,qr,EN,1,clareja,"Kathleen ","Kevin ",Global collaboration,"Technology ",Affordibility,,,4,3,,,,,,,,2,3,2,5,5
+2025-11-05 00:07:12,2025-11-05 00:09:38,0,*******,100,145,1,2025-11-05 00:09:38,R_9P1M33sIoxP4YGv,*******,*******,*******,*******,*******,*******,qr,EN,1,Fugey,Dawn,Rod,Not commercial yet,We cant go alone,"When will climate change impacts become materially more radical, will we see a step in climate change?",,,5,3,,,,,,,,3,2,2,2,6
+2025-11-05 00:07:06,2025-11-05 00:09:43,0,*******,100,156,1,2025-11-05 00:09:43,R_4vjO4ZZz3As7SLf,*******,*******,*******,*******,*******,*******,qr,EN,1,John,Mavis,Brian,Cost,"Availability technology ","Political instability ",,,3,3,,,,,,,,2,4,2,6,3
+2025-11-05 00:07:07,2025-11-05 00:09:47,0,*******,100,160,1,2025-11-05 00:09:48,R_47FUv9Zs9x4J2LL,*******,*******,*******,*******,*******,*******,qr,EN,1,Jay,Joan,Dennis,,,,,,,,Collaborative,Sustainable,Global,,,5,5,1,2,2,7,7
+2025-11-05 00:07:09,2025-11-05 00:09:51,0,*******,100,161,1,2025-11-05 00:09:51,R_47EGjjoXATWllQH,*******,*******,*******,*******,*******,*******,qr,EN,1,Clubman,Georgie,Bob,Follow the money,Long term government alignment,Who pays for it,,,4,4,,,,,,,,2,6,2,7,6
+2025-11-05 00:07:08,2025-11-05 00:10:18,0,*******,100,190,1,2025-11-05 00:10:19,R_42nHCLiMw1DACZh,*******,*******,*******,*******,*******,*******,qr,EN,1,Archie,Julie,Kevin,,,,,,,,"Global governance alignment on sustainability necessary ",Demand for sustainable goods needed to spark change,"Need management of information communication  (limit spread of propaganda and agendas) ",,,4,3,3,6,2,5,5
+2025-11-05 00:07:18,2025-11-05 00:10:51,0,*******,100,213,1,2025-11-05 00:10:52,R_495DIXjHKPlUZKt,*******,*******,*******,*******,*******,*******,qr,EN,1,Utred,Trisha,Rod,,,,,,,,Government direction and planning will make a big difference to the effective use off money,New technology is going to be key but likely expensive at least initially,Social licence is ley,,,5,2,4,2,2,6,6
+2025-11-05 00:04:59,2025-11-05 00:10:52,0,*******,100,353,1,2025-11-05 00:10:53,R_9uEx0XcvjZBHeP1,*******,*******,*******,*******,*******,*******,qr,EN,1,Peebs,Marlene,John,,,,,,,,Uncertainty in futures,Need for greater coordinatiom,What galvanises response,,,4,4,2,2,2,3,3
+2025-11-05 00:07:39,2025-11-05 00:10:58,0,*******,100,198,1,2025-11-05 00:10:58,R_4YK7ZU2eGSXSqXk,*******,*******,*******,*******,*******,*******,anonymous,EN,1,Shuggie,Gill,David,,,,,,,,Scale and willingness of other countries to also invest,"Consequences of inaction ",Ability to achieve cooperative approach,,,5,4,2,3,2,6,6
+2025-11-05 00:07:10,2025-11-05 00:11:05,0,*******,100,235,1,2025-11-05 00:11:05,R_9kdF0mcRUWKsHLU,*******,*******,*******,*******,*******,*******,qr,EN,1,Chief,Justina,Mere,"Strong governance and coordination of sustainability ","High demand in Energy ",Global target to meet net zero,,,2,3,,,,,,,,6,5,6,5,5
+2025-11-05 00:07:10,2025-11-05 00:11:06,0,*******,100,236,1,2025-11-05 00:11:07,R_9tkSwRCFIC7tmNj,*******,*******,*******,*******,*******,*******,qr,EN,1,SuzB,Dianne,Leon,,,,,,,,"What are the sources of investment ",Execution capability lacking,"Lack of incentives ",,,5,1,2,2,2,7,6
+2025-11-05 00:07:19,2025-11-05 00:11:08,0,*******,100,228,1,2025-11-05 00:11:08,R_4uFylH6nLhNafHb,*******,*******,*******,*******,*******,*******,qr,EN,1,Workshop1,Glenise,Damien,Level of global government policy coordination,Pace of technological innovation / advancement,"Timing of hugely impactful / disruptive climate change impacts ",Australian government policy,,5,2,,,,,,,,1,1,2,4,3
+2025-11-05 00:07:07,2025-11-05 00:11:13,0,*******,100,246,1,2025-11-05 00:11:14,R_4A9qnLRvTUznGKd,*******,*******,*******,*******,*******,*******,qr,EN,1,"Weelz ",Pat,Peter,,,,,,,,"Catalyst for change ","Resources meaning people ","Willingness to change ",,,1,1,3,2,2,6,4
+2025-11-05 00:07:05,2025-11-05 00:11:18,0,*******,100,253,1,2025-11-05 00:11:19,R_4rY4eMiv8T6ykkj,*******,*******,*******,*******,*******,*******,qr,EN,1,Bamber,Helen,John,,,,,,,,Deindustrialise the economy would reduce emission,we need to focus on lowering global emissions - if our emission intensive industries are the lowest in the world - keep doing them,keep focussed on lowest cost of abatement - not decarbonisation at all cost,watch for carbon leakage,,5,1,1,1,2,7,7
+2025-11-05 00:07:06,2025-11-05 00:11:47,0,*******,100,281,1,2025-11-05 00:11:48,R_4tBBAhIm1TFoLHX,*******,*******,*******,*******,*******,*******,qr,EN,1,Jack,Maxine,Doug,"Economics of renewable energy relative to carbon intensive ",Level of alignment on policy globally,Potential for technology breakthrough that is not conceivable today,Conscience will only get us so far,,3,2,,,,,,,,2,3,2,5,6
+2025-11-05 00:08:55,2025-11-05 00:11:49,0,*******,100,174,1,2025-11-05 00:11:49,R_9wjFgk1t1G5rEf2,*******,*******,*******,*******,*******,*******,qr,EN,1,Star Gaze,SM,K,"Technology development ",Government action,Social pressure,,,3,3,,,,,,,,5,5,2,5,5
+2025-11-05 00:07:10,2025-11-05 00:12:14,0,*******,100,304,1,2025-11-05 00:12:14,R_43yDCp0hYys6nmh,*******,*******,*******,*******,*******,*******,qr,EN,1,Ze,Nina,Paulo,"Embed energy in export products ","Renewable alternative to coal and natural gas - using existing infrastructure ","Rehabilitation of landscapes and use of regenerative agriculture to produce feedstocks ",,,3,2,,,,,,,,1,2,2,3,5
+2025-11-05 00:09:19,2025-11-05 00:12:21,0,*******,100,182,1,2025-11-05 00:12:22,R_9pX2MvN14TC8CZK,*******,*******,*******,*******,*******,*******,qr,EN,1,Jk,"Judith ",Dalton,"Geo political stability ",Cost of transition challenges,Consumer demand challenges,,,4,2,,,,,,,,3,5,2,3,3
+2025-11-05 00:08:58,2025-11-05 00:12:29,0,*******,100,210,1,2025-11-05 00:12:29,R_4041xwJ9bPKe6tz,*******,*******,*******,*******,*******,*******,qr,EN,1,"Coxy ",Barbara,James,,,,,,,,"Short term politics ","Greed ","Dollars still drive decisions ",,,3,1,2,5,2,5,5
+2025-11-05 00:07:14,2025-11-05 00:13:30,0,*******,100,376,1,2025-11-05 00:13:31,R_4kA3fsqC4bxQSKD,*******,*******,*******,*******,*******,*******,qr,EN,1,Floss,Margaret,Barry,More negative scenarios than positive ones,Concerted ageement on the need and action is the only way forward,Do we have to go through pain before we act,After the exercise I’m more negative about when could be achieved,Run out if thoughts,4,3,,,,,,,,3,2,2,4,3
+2025-11-05 19:29:30,2025-11-05 19:34:57,0,*******,100,327,1,2025-11-05 19:34:58,R_4YJP5cxZ7hASz4g,*******,*******,*******,*******,*******,*******,anonymous,EN,1,Spike,Doreen,Desmond,,,,,,,,Climate change impacts,Global cooperation,Demand for low carbon solutions,,,4,1,2,4,2,5,5
+2025-11-05 22:50:56,2025-11-05 22:54:08,0,*******,100,191,1,2025-11-05 22:54:08,R_9Frtry2wj68qvTj,*******,*******,*******,*******,*******,*******,qr,EN,1,George,"Joan ",Gordon,,,,,,,,It’s massive,"It will need sustained resolve in the face of skepticism ",Governance will be needed and tested,,,2,3,2,3,2,6,3
+2025-11-05 00:07:14,2025-11-05 00:07:32,0,*******,15,17,0,2025-11-12 00:07:33,R_9FAJ8Hp0tb0uBBn,*******,*******,*******,*******,*******,*******,qr,EN,1,,,,,,,,,,,,,,,,,,,,,,

@@ -1,0 +1,202 @@
+---
+title: "Pre and Post Analysis"
+format: html
+date: "2025-11-19"
+---
+
+  
+
+
+```{r setup, include=FALSE}
+
+
+library(dplyr)
+library(effectsize)
+library(ggplot2)
+library(ez)
+library(tidyverse)
+library(lme4)
+library(lmerTest)
+
+library(readr)
+post <- read_csv("Post-Survey Workshop Brisbane- Experimental Group_November 19, 2025_07.36.csv", col_names = FALSE) %>% 
+  {colnames(.) <- .[1, ]; .[-c(1,2,3), ]}
+
+
+
+
+library(readr)
+pre <- read_csv("Pre- Survey Workshop Brisbane- Experimental Group_November 19, 2025_07.35.csv",  col_names = FALSE) %>% 
+  {colnames(.) <- .[1, ]; .[-c(1,2,3), ]}
+
+print(pre)
+
+
+```
+
+
+```{r remove-people-who-rejected-informed-consent, include=FALSE}
+
+
+post_updated <- post %>%
+  filter(trimws(Confirm_Data) != "2") 
+
+#for post data use post_updated data set
+
+#rename columns appropriately
+
+
+
+
+post_updated <- post_updated %>%
+  rename(Post_Money_Estimate= Pre_Money_Estimate, 
+  Post_Money_Confidence= Pre_Money_Confidence)
+
+```
+
+
+
+```{r match-people-based-on-nicknames, include=FALSE}
+
+pre$Nickname  <- tolower(trimws(pre$Nickname))
+post_updated$Post_Nickname <- tolower(trimws(post_updated$Post_Nickname))
+
+#join data sets
+
+merged <- pre %>%
+  left_join(post_updated, by = c("Nickname" = "Post_Nickname"))
+
+#see if join worked
+
+unmatched_pre <- anti_join(pre, post_updated, by = c("Nickname" = "Post_Nickname"))
+unmatched_pre #3 rows -> capstain, billyboy, bent
+
+unmatched_post <- anti_join(post_updated, pre, by = c("Post_Nickname" = "Nickname"))
+unmatched_post # 1 row -> stargaze
+
+
+
+# NOTES
+#nicknames (1) capstain (recordid= R_4k03G2DABiGoIzp), (2) billyboy and (3) stargaze could not be matched
+
+#TO-DO
+#we have only 26 matching responses total
+
+
+#clean data set remove the following rows:
+cleaned_merged <- merged %>% 
+  filter(
+    !is.na(Nickname),                                   # remove NA nicknames
+    !Nickname %in% c("star gaze", "bent", "capstain", "billyboy")   # remove these nicknames
+  )
+
+
+```
+
+
+
+
+```{r compare-post-pre-estimates, include=FALSE}
+
+
+#is it ok to compare numerical numbers of years AND money?
+
+
+#create a single pre score variable
+cleaned_merged <- cleaned_merged %>%
+  mutate(
+    pre_estimate = coalesce(Pre_Year_Estimate, Pre_Money_Estimate)
+  )
+
+
+
+#create a single post score variable
+cleaned_merged <- cleaned_merged %>%
+  mutate(
+    post_estimate = coalesce(Post_Year_Estimate, Post_Money_Estimate)
+  )
+
+
+#descriptive stats for pre estimate vs post estimate
+
+str(cleaned_merged$pre_estimate)
+str(cleaned_merged$post_estimate)
+
+cleaned_merged$pre_estimate  <- as.numeric(cleaned_merged$pre_estimate)
+cleaned_merged$post_estimate <- as.numeric(cleaned_merged$post_estimate)
+
+cleaned_merged %>%
+  summarise(
+    mean_pre  = mean(pre_estimate, na.rm = TRUE),
+    sd_pre    = sd(pre_estimate, na.rm = TRUE),
+    mean_post = mean(post_estimate, na.rm = TRUE),
+    sd_post   = sd(post_estimate, na.rm = TRUE),
+    n         = n() 
+  )
+
+
+plot_data <- cleaned_merged %>%
+  select(pre_estimate, post_estimate) %>%
+  pivot_longer(cols = everything(),
+               names_to = "time",
+               values_to = "estimate")
+
+
+# Ensure PRE is first
+plot_data$time <- factor(plot_data$time, 
+                         levels = c("pre_estimate", "post_estimate"))
+
+ggplot(plot_data, aes(x = time, y = estimate)) +
+  geom_boxplot(fill = "lightblue", alpha = 0.6) +
+  stat_summary(fun = "mean", geom = "point", size = 3, color = "red") +
+  labs(
+    title = "Pre vs Post Estimates",
+    x = "Pre and Post Intervention",
+    y = "Estimate Value"
+  ) +
+  theme_minimal(base_size = 14)
+
+```
+
+```{r t-test-pre-vs-post-estimate, include=FALSE}
+
+t.test(cleaned_merged$post_estimate, cleaned_merged$pre_estimate,
+       paired = TRUE)
+
+
+cleaned_merged<- cleaned_merged %>%
+  mutate(change = post_estimate - pre_estimate)
+
+summary(cleaned_merged$change)
+mean(cleaned_merged$change, na.rm = TRUE)
+sd(cleaned_merged$change, na.rm = TRUE)
+
+
+#effect size
+
+# Compute difference scores
+diff_scores <- cleaned_merged$post_estimate - cleaned_merged$pre_estimate
+
+# Cohen's d for paired samples
+cohens_d <- mean(diff_scores, na.rm = TRUE) / sd(diff_scores, na.rm = TRUE)
+
+cohens_d
+
+
+cleaned_merged_long <- cleaned_merged %>%
+  select(Nickname, pre_estimate, post_estimate) %>%
+  pivot_longer(cols = c(pre_estimate, post_estimate),
+               names_to = "time",
+               values_to = "estimate") %>%
+  mutate(time = factor(time, levels = c("pre_estimate", "post_estimate")))
+
+ggplot(cleaned_merged_long, aes(x = time, y = estimate, group = Nickname)) +
+  geom_line(alpha = 0.4) +
+  geom_point(size = 3) +
+  theme_minimal() +
+  labs(title = "Pre vs Post Estimates (Paired)",
+       x = "",
+       y = "Estimate")
+
+
+```

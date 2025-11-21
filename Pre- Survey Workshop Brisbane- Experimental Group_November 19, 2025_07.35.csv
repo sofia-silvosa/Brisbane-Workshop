@@ -1,0 +1,324 @@
+StartDate,EndDate,Status,IPAddress,Progress,Duration (in seconds),Finished,RecordedDate,ResponseId,RecipientLastName,RecipientFirstName,RecipientEmail,ExternalReference,LocationLatitude,LocationLongitude,DistributionChannel,UserLanguage,Confirm_Data,Nickname,Mom_FirstName,Dad_FirstName,Sector,Sector_7_TEXT,WorkExperience,Pre_QT_Year_1,Pre_QT_Year_2,Pre_QT_Year_3,Pre_QT_Year_4,Pre_QT_Year_5,Pre_Year_Estimate,Pre_Year_Confidence,Pre_QT_Money_1,Pre_QT_Money_2,Pre_QT_Money_3,Pre_QT_Money_4,Pre_QT_Money_5,Pre_Money_Estimate,Pre_Money_Confidence,FossilFuel_Year,FossilFuel_Confident,AUS_Resources,AUS_Resources_5_TEXT,RankAUS_Resources_1,RankAUS_Resources_2,RankAUS_Resources_3,RankAUS_Resources_4,RankAUS_Resources_5,AUS_Challenges_1,AUS_Challenges_2,AUS_Challenges_3,AUS_Challenges_4,AUS_Challenges_5,AUS_Challenges_5_TEXT,inside_view_1,inside_view_2,attention_check,outside_view_1,outside view_2,NPI_1,NPI_2,NPI_3,NPI_4,NPI_5,NPI_6,NPI_7,NPI_8,NPI_9,NPI_10,NPI_11,NPI_12,NPI_13,NPI_14,NPI_15,NPI_16
+Start Date,End Date,Response Type,IP Address,Progress,Duration (in seconds),Finished,Recorded Date,Response ID,Recipient Last Name,Recipient First Name,Recipient Email,External Data Reference,Location Latitude,Location Longitude,Distribution Channel,User Language,Do you consent to allow us to use your survey responses for research purposes?,Please give yourself a nickname for the purpose of this workshop. Please write this down somewhere because you will need to input this nickname again in a follow-up survey.,What's your mother's first name?,What's your father's first name?,Which sector are you working in? - Selected Choice,Which sector are you working in? - Other - Text,How long is your working experience in that sector?,"By when do you think Australia will be able to become a net-zero economy? This could range from any year as early as 2040 or after 2070.
+
+
+
+But before you provide that estimate, please write down the thoughts that go through your mind as you estimate the year by which Australia will become a net-zero economy, thoughts that relate to the time it takes to achieve net-zero.
+
+
+
+Please try to come up with at least 3 thoughts. - Thought 1","By when do you think Australia will be able to become a net-zero economy? This could range from any year as early as 2040 or after 2070.
+
+
+
+But before you provide that estimate, please write down the thoughts that go through your mind as you estimate the year by which Australia will become a net-zero economy, thoughts that relate to the time it takes to achieve net-zero.
+
+
+
+Please try to come up with at least 3 thoughts. - Thought 2","By when do you think Australia will be able to become a net-zero economy? This could range from any year as early as 2040 or after 2070.
+
+
+
+But before you provide that estimate, please write down the thoughts that go through your mind as you estimate the year by which Australia will become a net-zero economy, thoughts that relate to the time it takes to achieve net-zero.
+
+
+
+Please try to come up with at least 3 thoughts. - Thought 3","By when do you think Australia will be able to become a net-zero economy? This could range from any year as early as 2040 or after 2070.
+
+
+
+But before you provide that estimate, please write down the thoughts that go through your mind as you estimate the year by which Australia will become a net-zero economy, thoughts that relate to the time it takes to achieve net-zero.
+
+
+
+Please try to come up with at least 3 thoughts. - Thought 4","By when do you think Australia will be able to become a net-zero economy? This could range from any year as early as 2040 or after 2070.
+
+
+
+But before you provide that estimate, please write down the thoughts that go through your mind as you estimate the year by which Australia will become a net-zero economy, thoughts that relate to the time it takes to achieve net-zero.
+
+
+
+Please try to come up with at least 3 thoughts. - Thought 5","Now, please provide your estimate by when you think Australia will become a net-zero economy.",How confident are you about the estimate you just gave?,"What total capital investment is needed for a clean energy supply and industrial decarbonization infrastructure, for Australia to become a net-zero economy? This could be anything from less than a $1 trillion to more than $3 trillion AUD.
+
+
+
+But before you provide that estimate, please write down the thoughts that go through your mind as you estimate the capital investment in clean energy supply and industrial decarbonization structure infrastructure needed for Australia to become a net-zero economy, thoughts that relate to the total capital needed to achieve net-zero. 
+
+
+
+Please try to come up with at least 3 thoughts. - Thought 1","What total capital investment is needed for a clean energy supply and industrial decarbonization infrastructure, for Australia to become a net-zero economy? This could be anything from less than a $1 trillion to more than $3 trillion AUD.
+
+
+
+But before you provide that estimate, please write down the thoughts that go through your mind as you estimate the capital investment in clean energy supply and industrial decarbonization structure infrastructure needed for Australia to become a net-zero economy, thoughts that relate to the total capital needed to achieve net-zero. 
+
+
+
+Please try to come up with at least 3 thoughts. - Thought 2","What total capital investment is needed for a clean energy supply and industrial decarbonization infrastructure, for Australia to become a net-zero economy? This could be anything from less than a $1 trillion to more than $3 trillion AUD.
+
+
+
+But before you provide that estimate, please write down the thoughts that go through your mind as you estimate the capital investment in clean energy supply and industrial decarbonization structure infrastructure needed for Australia to become a net-zero economy, thoughts that relate to the total capital needed to achieve net-zero. 
+
+
+
+Please try to come up with at least 3 thoughts. - Thought 3","What total capital investment is needed for a clean energy supply and industrial decarbonization infrastructure, for Australia to become a net-zero economy? This could be anything from less than a $1 trillion to more than $3 trillion AUD.
+
+
+
+But before you provide that estimate, please write down the thoughts that go through your mind as you estimate the capital investment in clean energy supply and industrial decarbonization structure infrastructure needed for Australia to become a net-zero economy, thoughts that relate to the total capital needed to achieve net-zero. 
+
+
+
+Please try to come up with at least 3 thoughts. - Thought 4","What total capital investment is needed for a clean energy supply and industrial decarbonization infrastructure, for Australia to become a net-zero economy? This could be anything from less than a $1 trillion to more than $3 trillion AUD.
+
+
+
+But before you provide that estimate, please write down the thoughts that go through your mind as you estimate the capital investment in clean energy supply and industrial decarbonization structure infrastructure needed for Australia to become a net-zero economy, thoughts that relate to the total capital needed to achieve net-zero. 
+
+
+
+Please try to come up with at least 3 thoughts. - Thought 5","Now, please provide your estimate for what total capital investment in clean energy supply and industrial decarbonization infrastructure is needed for Australia to become a net-zero economy.",How confident are you about the estimate you just gave?,By when do you think Australia will phase out its fossil fuel exports?,How confident are you about the estimate you just gave?,Which resource exports will replace Australia’s fossil fuel exports? (multiple answers possible) - Selected Choice,Which resource exports will replace Australia’s fossil fuel exports? (multiple answers possible) - Other - Text,"For the resource(s) you selected in the previous question, please rank them in order of importance for replacing Australia’s fossil fuel exports. 
+
+
+
+Rank these in order of importance, with the most important being on top, by moving the boxes up and down on the screen.
+
+
+
+Please consider only emissions within Australian territory and not the emissions resulting for the use of Australia’s exported commodities abroad. - Low-carbon iron and other metals","For the resource(s) you selected in the previous question, please rank them in order of importance for replacing Australia’s fossil fuel exports. 
+
+
+
+Rank these in order of importance, with the most important being on top, by moving the boxes up and down on the screen.
+
+
+
+Please consider only emissions within Australian territory and not the emissions resulting for the use of Australia’s exported commodities abroad. - Low-carbon fuels derived from renewable electricity","For the resource(s) you selected in the previous question, please rank them in order of importance for replacing Australia’s fossil fuel exports. 
+
+
+
+Rank these in order of importance, with the most important being on top, by moving the boxes up and down on the screen.
+
+
+
+Please consider only emissions within Australian territory and not the emissions resulting for the use of Australia’s exported commodities abroad. - Low-carbon fuels derived from natural gas (with CCS)","For the resource(s) you selected in the previous question, please rank them in order of importance for replacing Australia’s fossil fuel exports. 
+
+
+
+Rank these in order of importance, with the most important being on top, by moving the boxes up and down on the screen.
+
+
+
+Please consider only emissions within Australian territory and not the emissions resulting for the use of Australia’s exported commodities abroad. - We will export fossil fuels and import CO2 for sequestration in Australia","For the resource(s) you selected in the previous question, please rank them in order of importance for replacing Australia’s fossil fuel exports. 
+
+
+
+Rank these in order of importance, with the most important being on top, by moving the boxes up and down on the screen.
+
+
+
+Please consider only emissions within Australian territory and not the emissions resulting for the use of Australia’s exported commodities abroad. - ${q://QID12/ChoiceTextEntryValue/5}","What are the biggest challenges to achieving Australia’s decarbonization goals – rank top (biggest) to bottom (least) influence? 
+
+
+
+Rank these in order of most to least influence, by moving the boxes up and down on the screen. - Customer demand and willingness to pay","What are the biggest challenges to achieving Australia’s decarbonization goals – rank top (biggest) to bottom (least) influence? 
+
+
+
+Rank these in order of most to least influence, by moving the boxes up and down on the screen. - Access to capital","What are the biggest challenges to achieving Australia’s decarbonization goals – rank top (biggest) to bottom (least) influence? 
+
+
+
+Rank these in order of most to least influence, by moving the boxes up and down on the screen. - Community opposition to large-scale infrastructure projects","What are the biggest challenges to achieving Australia’s decarbonization goals – rank top (biggest) to bottom (least) influence? 
+
+
+
+Rank these in order of most to least influence, by moving the boxes up and down on the screen. - Lack of durable supporting policy and coordination","What are the biggest challenges to achieving Australia’s decarbonization goals – rank top (biggest) to bottom (least) influence? 
+
+
+
+Rank these in order of most to least influence, by moving the boxes up and down on the screen. - Other","What are the biggest challenges to achieving Australia’s decarbonization goals – rank top (biggest) to bottom (least) influence? 
+
+
+
+Rank these in order of most to least influence, by moving the boxes up and down on the screen. - Other - Text","How much do you agree or disagree with the following statements when you provide time or cost estimates for projects?
+
+
+
+Please read each statement carefully. - Every project is different; thus, comparing a given project to other projects is unnecessary.","How much do you agree or disagree with the following statements when you provide time or cost estimates for projects?
+
+
+
+Please read each statement carefully. - If at all, it’s better to draw takeaways from successful projects than from failed ones.","How much do you agree or disagree with the following statements when you provide time or cost estimates for projects?
+
+
+
+Please read each statement carefully. - If you are paying attention to this, please select ""Disagree"" for this item.","How much do you agree or disagree with the following statements when you provide time or cost estimates for projects?
+
+
+
+Please read each statement carefully. - It helps to compare this project with similar past cases to make more reliable time and cost estimates.","How much do you agree or disagree with the following statements when you provide time or cost estimates for projects?
+
+
+
+Please read each statement carefully. - It is important to base project forecasts on prior experiences with similar projects, independent of their success or failure.","Read each pair of statements below and select the one that comes closest to describing your feelings and beliefs about yourself.
+
+
+
+You may feel that neither statement describes you well, but pick the one that comes closest.
+
+
+
+Please complete all pairs. - I really like to be the center of attention:It makes me uncomfortable to be the center of attention","Read each pair of statements below and select the one that comes closest to describing your feelings and beliefs about yourself.
+
+
+
+You may feel that neither statement describes you well, but pick the one that comes closest.
+
+
+
+Please complete all pairs. - I am no better or no worse than most people:I think I am a special person","Read each pair of statements below and select the one that comes closest to describing your feelings and beliefs about yourself.
+
+
+
+You may feel that neither statement describes you well, but pick the one that comes closest.
+
+
+
+Please complete all pairs. - Everybody likes to hear my stories:Sometimes I tell good stories","Read each pair of statements below and select the one that comes closest to describing your feelings and beliefs about yourself.
+
+
+
+You may feel that neither statement describes you well, but pick the one that comes closest.
+
+
+
+Please complete all pairs. - I usually get the respect that I deserve:I insist upon getting the respect that is due me","Read each pair of statements below and select the one that comes closest to describing your feelings and beliefs about yourself.
+
+
+
+You may feel that neither statement describes you well, but pick the one that comes closest.
+
+
+
+Please complete all pairs. - I don't mind following orders:I like having authority over people","Read each pair of statements below and select the one that comes closest to describing your feelings and beliefs about yourself.
+
+
+
+You may feel that neither statement describes you well, but pick the one that comes closest.
+
+
+
+Please complete all pairs. - I am going to be a great person:I hope I am going to be successful","Read each pair of statements below and select the one that comes closest to describing your feelings and beliefs about yourself.
+
+
+
+You may feel that neither statement describes you well, but pick the one that comes closest.
+
+
+
+Please complete all pairs. - People sometimes believe what I tell them:I can make anybody believe anything I want them to","Read each pair of statements below and select the one that comes closest to describing your feelings and beliefs about yourself.
+
+
+
+You may feel that neither statement describes you well, but pick the one that comes closest.
+
+
+
+Please complete all pairs. - I expect a great deal from other people:I like to do things for other people","Read each pair of statements below and select the one that comes closest to describing your feelings and beliefs about yourself.
+
+
+
+You may feel that neither statement describes you well, but pick the one that comes closest.
+
+
+
+Please complete all pairs. - I like to be the center of attention:I prefer to blend in with the crowd","Read each pair of statements below and select the one that comes closest to describing your feelings and beliefs about yourself.
+
+
+
+You may feel that neither statement describes you well, but pick the one that comes closest.
+
+
+
+Please complete all pairs. - I am much like everybody else:I am an extraordinary person","Read each pair of statements below and select the one that comes closest to describing your feelings and beliefs about yourself.
+
+
+
+You may feel that neither statement describes you well, but pick the one that comes closest.
+
+
+
+Please complete all pairs. - I always know what I am doing:Sometimes I am not sure of what I am doing","Read each pair of statements below and select the one that comes closest to describing your feelings and beliefs about yourself.
+
+
+
+You may feel that neither statement describes you well, but pick the one that comes closest.
+
+
+
+Please complete all pairs. - I don't like it when I find myself manipulating people:I find it easy to manipulate people","Read each pair of statements below and select the one that comes closest to describing your feelings and beliefs about yourself.
+
+
+
+You may feel that neither statement describes you well, but pick the one that comes closest.
+
+
+
+Please complete all pairs. - Being an authority doesn't mean that much to me:People always seem to recognize my authority","Read each pair of statements below and select the one that comes closest to describing your feelings and beliefs about yourself.
+
+
+
+You may feel that neither statement describes you well, but pick the one that comes closest.
+
+
+
+Please complete all pairs. - I know that I am good because everybody keeps telling me so:When people compliment me I sometimes get embarrassed","Read each pair of statements below and select the one that comes closest to describing your feelings and beliefs about yourself.
+
+
+
+You may feel that neither statement describes you well, but pick the one that comes closest.
+
+
+
+Please complete all pairs. - I try not to be a show off:I am apt to show off if I get the chance","Read each pair of statements below and select the one that comes closest to describing your feelings and beliefs about yourself.
+
+
+
+You may feel that neither statement describes you well, but pick the one that comes closest.
+
+
+
+Please complete all pairs. - I am more capable than other people:There is a lot that I can learn from other people"
+"{""ImportId"":""startDate"",""timeZone"":""America/Denver""}","{""ImportId"":""endDate"",""timeZone"":""America/Denver""}","{""ImportId"":""status""}","{""ImportId"":""ipAddress""}","{""ImportId"":""progress""}","{""ImportId"":""duration""}","{""ImportId"":""finished""}","{""ImportId"":""recordedDate"",""timeZone"":""America/Denver""}","{""ImportId"":""_recordId""}","{""ImportId"":""recipientLastName""}","{""ImportId"":""recipientFirstName""}","{""ImportId"":""recipientEmail""}","{""ImportId"":""externalDataReference""}","{""ImportId"":""locationLatitude""}","{""ImportId"":""locationLongitude""}","{""ImportId"":""distributionChannel""}","{""ImportId"":""userLanguage""}","{""ImportId"":""QID16""}","{""ImportId"":""QID2_TEXT""}","{""ImportId"":""QID20_TEXT""}","{""ImportId"":""QID21_TEXT""}","{""ImportId"":""QID3""}","{""ImportId"":""QID3_7_TEXT""}","{""ImportId"":""QID4""}","{""ImportId"":""QID6_1""}","{""ImportId"":""QID6_2""}","{""ImportId"":""QID6_3""}","{""ImportId"":""QID6_4""}","{""ImportId"":""QID6_5""}","{""ImportId"":""QID7""}","{""ImportId"":""QID9""}","{""ImportId"":""QID17_1""}","{""ImportId"":""QID17_2""}","{""ImportId"":""QID17_3""}","{""ImportId"":""QID17_4""}","{""ImportId"":""QID17_5""}","{""ImportId"":""QID18""}","{""ImportId"":""QID19""}","{""ImportId"":""QID10""}","{""ImportId"":""QID11""}","{""ImportId"":""QID12""}","{""ImportId"":""QID12_5_TEXT""}","{""ImportId"":""QID13_1""}","{""ImportId"":""QID13_2""}","{""ImportId"":""QID13_3""}","{""ImportId"":""QID13_4""}","{""ImportId"":""QID13_5""}","{""ImportId"":""QID14_1""}","{""ImportId"":""QID14_2""}","{""ImportId"":""QID14_3""}","{""ImportId"":""QID14_4""}","{""ImportId"":""QID14_5""}","{""ImportId"":""QID14_5_TEXT""}","{""ImportId"":""QID25_2""}","{""ImportId"":""QID25_3""}","{""ImportId"":""QID25_6""}","{""ImportId"":""QID25_7""}","{""ImportId"":""QID25_11""}","{""ImportId"":""QID24_1""}","{""ImportId"":""QID24_4""}","{""ImportId"":""QID24_5""}","{""ImportId"":""QID24_6""}","{""ImportId"":""QID24_7""}","{""ImportId"":""QID24_8""}","{""ImportId"":""QID24_9""}","{""ImportId"":""QID24_10""}","{""ImportId"":""QID24_11""}","{""ImportId"":""QID24_12""}","{""ImportId"":""QID24_13""}","{""ImportId"":""QID24_14""}","{""ImportId"":""QID24_15""}","{""ImportId"":""QID24_16""}","{""ImportId"":""QID24_17""}","{""ImportId"":""QID24_18""}"
+2025-11-04 19:45:06,2025-11-04 19:53:53,0,*******,100,527,1,2025-11-04 19:53:54,R_9L6bik4VnyhRlPd,*******,*******,*******,*******,*******,*******,qr,EN,1,Peebs,Marlene,John,6,,5,,,,,,,,Lack of master plan,Uncoordinated,Trade exposed industries,Opportunity,,4,3,5,5,"2,3",,3,1,2,4,,2,4,3,1,5,,1,2,2,6,1,0,1,0,1,1,0,1,0,0,0,0,0,0,0,1,0
+2025-11-04 20:12:06,2025-11-04 20:24:06,0,*******,100,720,1,2025-11-04 20:24:07,R_9Nwj9Q92PesrkH5,*******,*******,*******,*******,*******,*******,qr,EN,1,clareja,Kathleen,Kevin,6,,5,International environment,Policy environment,Technology availability,Competing factors,Impacts of climate change,3,2,,,,,,,,4,2,"1,2,4",,1,2,3,4,,2,4,3,1,5,,3,4,2,6,5,0,1,0,1,0,0,1,0,0,1,0,1,0,0,1,1
+2025-11-04 21:04:17,2025-11-04 21:10:12,0,*******,100,355,1,2025-11-04 21:10:13,R_4BwCgj4p0TRH2Jb,*******,*******,*******,*******,*******,*******,qr,EN,1,Wantok,Lynne,Barry,2,,5,Government support,Consumer willingness,Addressing the NIMBY question,Funding,technology,5,1,,,,,,,,5,3,"1,2,3,4",,2,4,3,1,,2,3,1,4,5,,3,4,2,3,3,0,1,0,1,0,0,1,1,0,1,1,1,0,0,1,1
+2025-11-04 21:04:11,2025-11-04 21:11:49,0,*******,100,458,1,2025-11-04 21:11:50,R_4k03G2DABiGoIzp,*******,*******,*******,*******,*******,*******,qr,EN,1,Capstain,Barbara,Graham,3,,5,,,,,,,,Scale of power required,"Location where power is needed ",Draw / location demand,How to supply 24 hours a day,"Acceptance of less than 100% reliability ",3,1,5,3,5,,2,1,3,4,,2,4,3,1,5,,2,2,2,6,5,0,1,0,1,1,0,1,0,0,1,1,1,0,0,1,1
+2025-11-04 21:04:37,2025-11-04 21:12:03,0,*******,100,445,1,2025-11-04 21:12:03,R_4s0IqivazIxJHyh,*******,*******,*******,*******,*******,*******,qr,EN,1,Joe P,Maria,Peter,6,,5,2060,2070,2055,,,3,5,,,,,,,,3,4,1,,1,3,2,4,,2,1,4,3,5,,2,2,2,6,6,0,0,0,1,0,1,0,0,0,0,1,1,0,1,1,1
+2025-11-04 21:04:16,2025-11-04 21:12:28,0,*******,100,492,1,2025-11-04 21:12:29,R_4Y1ks8XlhAfZJzr,*******,*******,*******,*******,*******,*******,qr,EN,1,Billyboy,Karen,William,1,,5,Will be post 2050,Expensive transition,Lucky country,Batteries,Mining,4,2,,,,,,,,3,2,"1,2",,2,1,3,4,,2,3,1,4,5,,1,3,2,6,6,0,1,0,1,1,1,1,1,0,1,1,1,1,0,1,0
+2025-11-04 21:04:22,2025-11-04 21:13:27,0,*******,100,545,1,2025-11-04 21:13:27,R_4Gy5IKeF6GPEJlk,*******,*******,*******,*******,*******,*******,qr,EN,1,Clubman,Georgie,Bob,3,,5,Where the money comes from,Private sector buy in,Government policy change,,,4,4,,,,,,,,5,5,3,,2,3,1,4,,1,2,4,3,5,,2,2,2,1,6,0,0,0,1,1,1,1,0,0,0,0,1,1,0,1,0
+2025-11-04 21:04:21,2025-11-04 21:13:30,0,*******,100,548,1,2025-11-04 21:13:31,R_9xW7qexMsIy5I5U,*******,*******,*******,*******,*******,*******,qr,EN,1,Bamber,Helen,John,2,,5,Economic impact,people’s willingness to change / sacrifice,"Laws of physics/ chemistry ",Scale of challenge,global policy fragmentation,5,3,,,,,,,,5,3,"1,2,3,4,5","Not all carbon exports are for fuel - be careful with question ",5,4,2,3,1,2,3,4,1,5,,3,1,2,5,5,0,1,0,1,1,1,1,1,0,1,0,1,1,0,1,0
+2025-11-04 21:04:41,2025-11-04 21:13:45,0,*******,100,543,1,2025-11-04 21:13:45,R_9pGUIF3whUfzni0,*******,*******,*******,*******,*******,*******,anonymous,EN,1,Shuggie,Gill,David,2,,5,,,,,,,,Level of investment society is willing to support,The cost of inaction,What are the drivers,What does it look like,,5,2,2,2,2,,1,2,3,4,,2,1,4,3,5,,3,1,2,5,2,1,1,0,1,0,1,1,1,1,1,0,1,1,1,1,0
+2025-11-04 21:04:16,2025-11-04 21:14:23,0,*******,100,607,1,2025-11-04 21:14:24,R_9rIGw3jiUkGo9n5,*******,*******,*******,*******,*******,*******,qr,EN,1,George,Joan,Gordon,1,,5,"Ambitious ","Need to challenge ourselves ",Plenty of people fee like it’s all too hard,Some see it as an issue which falls outside their lifetime,Humans can do maxing things if we put our minds to it,1,3,,,,,,,,2,2,"1,2",,1,2,3,4,,2,4,1,3,5,,2,2,2,7,2,0,0,0,1,0,0,1,1,0,0,0,0,0,0,0,0
+2025-11-04 21:04:18,2025-11-04 21:14:33,0,*******,100,614,1,2025-11-04 21:14:33,R_9bW4kFBIDaWrI2H,*******,*******,*******,*******,*******,*******,qr,EN,1,Archie,Julie,Kevin,4,,5,,,,,,,,Significant distances of key assets and operations outside of capital cities,"Political turbulence ",Unbalanced  regulations (eg safeguard mechanism),Canberra think tanks are isolated from reality,"Consultant and contractor fees send almost every major project wildly over budget ",3,3,3,3,"1,5","We won’t ever replace the volume of coal we export with any one commodity ",2,5,3,4,1,3,2,5,1,4,Lack of executable vision,2,7,2,3,4,1,1,0,1,1,0,1,0,1,1,0,1,1,0,1,0
+2025-11-04 21:04:23,2025-11-04 21:14:36,0,*******,100,612,1,2025-11-04 21:14:36,R_99nzNIOp5aq3hvQ,*******,*******,*******,*******,*******,*******,qr,EN,1,Jack,Maxine,Doug,2,,5,"Generational change - perspective ",Balance economic and climate outcomes,Transition contributing to economic wellbeing,It has to get really bad before the human race changes habits,,3,4,,,,,,,,3,2,"1,2",,2,1,3,4,,1,4,3,2,5,,3,2,2,5,6,0,0,0,1,0,0,0,0,0,0,0,1,0,0,1,0
+2025-11-04 21:04:31,2025-11-04 21:14:36,0,*******,100,605,1,2025-11-04 21:14:37,R_4CKoPjD2jg6G6B3,*******,*******,*******,*******,*******,*******,qr,EN,1,Jay,Joan,Dennis,6,,5,Supply Chain,Construction,Resource use,Mindset,"Collaboration ",3,3,,,,,,,,5,5,4,,4,3,2,1,,3,1,4,2,5,Collaboration of solutions,1,1,2,6,6,0,1,0,1,1,0,1,0,0,1,0,1,1,0,1,0
+2025-11-04 21:04:45,2025-11-04 21:14:38,0,*******,100,593,1,2025-11-04 21:14:39,R_9Rb4UngpXb2EPZI,*******,*******,*******,*******,*******,*******,qr,EN,1,Fugey,Dawn,Rod,3,,5,,,,,,,,What is our risk profile,What is our future population,How much existing grid needs replacing anyway,How far will electric vehile take really happen,,2,1,5,2,"2,3",,4,2,1,3,,4,1,3,2,5,,5,2,2,6,2,0,1,0,1,1,1,1,1,0,0,0,1,1,0,1,1
+2025-11-04 21:04:12,2025-11-04 21:14:41,0,*******,100,628,1,2025-11-04 21:14:41,R_4dGMzTphC8e8Ern,*******,*******,*******,*******,*******,*******,qr,EN,1,"AdamC ",Anne,Bruce,7,"Agriculture ",3,,,,,,,,Clean energy technology,Electrical cycle management,Electrical infrastructure upgrade,Fuel alternatives,Fuel network changes,5,3,5,3,"2,3",,3,1,2,4,,1,4,2,3,5,Developing country demand for cheap energy solutions,2,3,2,6,6,1,0,0,1,1,1,1,0,0,1,1,1,0,1,1,0
+2025-11-04 21:04:26,2025-11-04 21:15:51,0,*******,100,685,1,2025-11-04 21:15:52,R_4nVKrtUlji1OweJ,*******,*******,*******,*******,*******,*******,qr,EN,1,Spike,Doreen,Desmond,6,,5,,,,,,,,Escalation,Transmission,New technologies,Law of diminishing returns,Impact of climate change,4,1,3,1,"1,2,3",,4,2,1,3,,1,4,2,3,5,,3,4,2,6,5,0,1,0,1,1,0,1,1,0,0,0,1,0,0,1,0
+2025-11-04 21:04:25,2025-11-04 21:16:04,0,*******,100,699,1,2025-11-04 21:16:05,R_964GBHNMSPPkZON,*******,*******,*******,*******,*******,*******,qr,EN,1,Weelz,Pat,Peter,2,,5,,,,,,,,"Carbon storage infrastructure ","Reduction in emissions ","Battery storage ","Electricity distribution ",Population size,1,1,3,3,"1,2",,1,3,2,4,,2,1,3,4,5,,2,4,2,5,6,0,1,0,0,0,0,0,1,0,1,0,1,0,0,1,1
+2025-11-04 21:04:18,2025-11-04 21:16:37,0,*******,100,738,1,2025-11-04 21:16:38,R_97g4YsUM0BMaolg,*******,*******,*******,*******,*******,*******,qr,EN,1,Workshop1,Glenise,Damien,2,,5,How soon will negative impacts on individuals be big and widespread enough to prompt action,How much government policy will and investment will there be over the years,How much will energy demand increase through factors like AI,How long before there is an ‘in the money vs fossil energy’ option for all types of energy use,,4,2,,,,,,,,5,3,"1,2,4",,2,3,4,1,,1,4,3,2,5,,1,1,2,6,4,0,0,0,1,1,1,0,0,0,1,0,1,0,1,1,0
+2025-11-04 21:04:45,2025-11-04 21:17:10,0,*******,100,744,1,2025-11-04 21:17:10,R_4kyVH8WOj77CT2T,*******,*******,*******,*******,*******,*******,qr,EN,1,Jk,JUDITH,Dalton,4,,5,Significant cost of transition,"change required in consumer behaviour ","The scale of the transition is immense ",,,3,2,,,,,,,,4,2,3,,4,2,1,3,,3,2,4,1,5,,2,2,4,6,3,0,1,0,1,1,1,1,0,0,1,0,1,0,0,1,0
+2025-11-04 21:04:22,2025-11-04 21:17:16,0,*******,100,774,1,2025-11-04 21:17:16,R_94uAPXkEPKmfRo2,*******,*******,*******,*******,*******,*******,qr,EN,1,John,Mavis,Brian,3,,5,,,,,,,,Duration,Scale,"Spread of infrastructure ",,,3,2,3,2,"1,2,3",,3,4,1,2,,1,3,4,2,5,,2,4,2,5,6,0,1,0,1,0,0,1,0,0,1,1,1,1,0,1,0
+2025-11-04 21:04:30,2025-11-04 21:17:35,0,*******,100,784,1,2025-11-04 21:17:35,R_9iC5CnSGwDCrGnf,*******,*******,*******,*******,*******,*******,qr,EN,1,Utred,Trisha,Rod,6,,5,,,,,,,,Need to exit coal quickly,Need to manage the peaks and have some peaking capacity.,Is gas the peaking solution?,Population growth and capacity growth,Is nuclear a baseload solution?,5,2,5,2,3,,2,3,1,4,,2,4,1,3,5,,4,2,2,6,6,0,1,0,1,1,0,1,0,0,1,1,1,0,0,1,0
+2025-11-04 21:04:14,2025-11-04 21:17:36,0,*******,100,801,1,2025-11-04 21:17:36,R_4isbCFq48DE9VHX,*******,*******,*******,*******,*******,*******,qr,EN,1,Ze,Nina,Paulo,3,,2,,,,,,,,Transmission and grid firming,"Sustainable feedstocks for biofuels ","Logistic solutions for feedstocks and products ",,,4,1,2,1,"1,5",Biomethane and Torrefied biomass,1,4,3,5,2,2,3,4,1,5,,2,3,2,5,3,0,1,0,1,1,0,1,1,0,1,1,1,1,0,1,0
+2025-11-04 21:05:05,2025-11-04 21:17:47,0,*******,100,761,1,2025-11-04 21:17:48,R_9s6aWUK0EwCQkKV,*******,*******,*******,*******,*******,*******,qr,EN,1,Floss,Margaret,Barry,6,,5,What are our mandated targets,We aren’t going g to get there by thent,There’s a lot that needs to be done,Policy is going backwards - Trump!,"But it needs to happen ",3,2,,,,,,,,4,2,"1,2",,1,2,3,4,,1,3,4,2,5,,2,2,2,5,4,0,0,0,1,1,1,0,0,0,1,0,1,0,0,1,1
+2025-11-04 21:04:26,2025-11-04 21:18:42,0,*******,100,855,1,2025-11-04 21:18:42,R_4OObrPhpauRNShk,*******,*******,*******,*******,*******,*******,qr,EN,1,Coxy,"Barbara ",James,2,,5,,,,,,,,"Maintain exports ","Transmission infrastructure ","CCS ",Renewable gas,"Politics ",2,1,5,3,"1,2,3,4",,3,4,2,1,,2,4,3,1,5,,2,3,2,6,5,1,0,0,1,1,0,1,1,1,0,0,1,0,0,1,0
+2025-11-04 21:04:27,2025-11-04 21:18:46,0,*******,100,859,1,2025-11-04 21:18:47,R_95SlO3xKFjz9iB4,*******,*******,*******,*******,*******,*******,qr,EN,1,Chief,Justina,Mere,2,,4,,,,,,,,Meeting energy demand,Awareness of GHG emission expectation set by government bodies,measures taken to meet the net zero,,,1,1,1,1,"2,3",,3,2,1,4,,4,2,1,3,5,,5,4,4,4,5,0,1,0,0,1,0,1,0,1,0,0,1,1,0,1,0
+2025-11-04 21:04:29,2025-11-04 21:19:19,0,*******,100,889,1,2025-11-04 21:19:20,R_4Djrmk9vhjF2vRH,*******,*******,*******,*******,*******,*******,qr,EN,1,SuzB,Dianne,Leon,2,,5,Challenging,"Gas is required ","Current targets too ambitious ",Requires bipartisan alignment on strategy,Requires incentives,4,3,,,,,,,,4,2,"1,2,3,4",,3,4,1,2,,2,3,4,1,5,,2,2,2,7,6,0,0,0,1,0,1,0,1,0,0,1,1,0,0,1,0
+2025-11-04 21:04:44,2025-11-04 21:23:14,0,*******,100,1110,1,2025-11-04 21:23:14,R_9FKXbstCdyoeoEs,*******,*******,*******,*******,*******,*******,qr,EN,1,"Jez ",Alison,Colin,2,,5,"Renewables are not yet a constant and reliable power source ","Renewable infrastructure has not moved at pace and scale ","Traditional fuels continue as a large part of our energy mix  ","Impact on scope 3 emissions - households could be better subsidised ",,3,2,,,,,,,,4,3,4,,4,3,1,2,,4,3,2,1,5,,2,3,2,5,2,0,1,0,1,1,0,1,0,0,1,0,1,0,0,1,0
+2025-11-04 21:15:18,2025-11-04 21:31:04,0,*******,100,946,1,2025-11-04 21:31:05,R_9U5ZU7biUp0xgTD,*******,*******,*******,*******,*******,*******,qr,EN,1,EM,Ordanka,Blagoa,3,,5,Geopolitical pressures,Market trends,"Australian policy ",,,2,3,,,,,,,,2,1,"1,2,3",,1,2,3,4,,4,1,3,2,5,Technology feasibility to scale up,1,7,1,1,6,1,1,0,1,1,0,1,0,1,1,0,0,1,1,1,0
+2025-11-04 20:20:34,2025-11-04 21:13:10,0,*******,90,3156,0,2025-11-11 21:13:15,R_92onNkfpLsH2zrg,*******,*******,*******,*******,*******,*******,qr,EN,1,Bent,Dawn,Roy,5,,5,,,,,,,,Renewables,Social license,Delays,"Bankability ",,2,4,3,3,"1,5","Coal and gas as usual ",2,4,3,5,1,1,4,3,2,5,,,,,,,,,,,,,,,,,,,,,,
